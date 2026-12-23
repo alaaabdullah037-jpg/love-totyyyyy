@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My Love ❤️</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Amiri:wght@400;700&family=Cormorant+Garamond:wght@400;600&display=swap" rel="stylesheet">
+</head>
+<body>
+
+    <div class="stars"></div>
+
+    <main>
+        <!-- البداية -->
+        <section class="hero">
+            <p class="small-title">ONE LAST THING</p>
+            <h1>لتوتييي فروتييي كتكوتييي  ❤️</h1>
+            <p>في حاجة صغيرة مجهزاها ليك...</p>
+            <button onclick="showSection('countdown')">افتح هديتك</button>
+        </section>
+
+        <!-- العد التنازلي -->
+        <section id="countdown" class="hidden">
+            <p class="small-title">A NEW BEGINNING</p>
+            <h1 class="year">2027</h1>
+            <h2>العد التنازلي</h2>
+
+            <div class="timer">
+                <div><span id="days">00</span><small>يوم</small></div>
+                <div><span id="hours">00</span><small>ساعة</small></div>
+                <div><span id="minutes">00</span><small>دقيقة</small></div>
+                <div><span id="seconds">00</span><small>ثانية</small></div>
+            </div>
+
+            <button onclick="showSection('memories')">كمّل ❤️</button>
+        </section>
+
+        <!-- الذكريات -->
+        <section id="memories" class="hidden">
+            <p class="small-title">OUR MEMORIES</p>
+            <h1>ذكريات السنة</h1>
+
+            <div class="gallery">
+                <div class="photo">
+                    <img src="images/photo1.jpeg">
+                    <h3>January</h3>
+                </div>
+
+                <div class="photo">
+                    <img src="images/photo2.jpeg">
+                    <h3>March</h3>
+                </div>
+
+                <div class="photo">
+                    <img src="images/photo3.jpeg">
+                    <h3>August</h3>
+                </div>
+
+                <div class="photo">
+                    <img src="images/photo4.jpeg">
+                    <h3>December</h3>
+                </div>
+            </div>
+
+            <button onclick="showSection('letter')">في حاجة ليك 💌</button>
+        </section>
+
+        <!-- الجواب -->
+        <section id="letter" class="hidden">
+            <div class="letter">
+                <h2>إلى حبيبي</h2>
+                <p>
+                    مش عارفه اقول ايه   
+                    بس عايزة أقولك إن وجودك في حياتي
+                    من الحاجات الاساسيه في حياتي يا توتي 
+                    <br><br>
+                    أتمنى كل سنة نكون مع بعض،
+                    و نعمل ذكريات مجنونه اكتر و اكتر
+                    و تخاف عليا اكني لسه صغيرة ولا حاجة 
+                    <br><br>
+                    و اي حاجة صدرت مني خلال السنه دية 
+                    سوري عليها و حقك عليا يا توتي 
+                    متزعلش مني يا توتيييي
+                    <br><br>
+
+                    بحبك ❤️
+                </p>
+            </div>
+
+            <button onclick="showSection('question')">آخر حاجة</button>
+        </section>
+
+        <!-- السؤال الأخير -->
+        <section id="question" class="hidden">
+            <p class="small-title">ONE LAST QUESTION</p>
+            <h1>نكمل 2027 سوا؟ ❤️</h1>
+
+            <button onclick="yesAnswer()">أكيد ❤️</button>
+            <button class="no" onclick="noAnswer()">مش عارف</button>
+
+            <p id="answer"></p>
+        </section>
+
+    </main>
+
+    <script src="script.js"></script>
+</body>
+</html>
